@@ -1,0 +1,4 @@
+<resources>
+    <string name="hello">Hello test app!</string>
+    <string name="world">Hello World</string>
+</resources>
